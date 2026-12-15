@@ -1,0 +1,61 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 1991 >>
+stream
+q 0.750 0.080 0.120 rg 0.0 796.0 595.0 28.0 re f Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 1 0 0 1 161.0 805.0 Tm (DOCUMENTO SEM VALIDADE — PARA TESTE) Tj ET
+q 0.750 0.080 0.120 rg 0.0 18.0 595.0 28.0 re f Q
+BT /F2 13 Tf 1.000 1.000 1.000 rg 1 0 0 1 161.0 27.0 Tm (DOCUMENTO SEM VALIDADE — PARA TESTE) Tj ET
+BT /F2 11 Tf 0.750 0.080 0.120 rg 0 1 -1 0 34.0 230.0 Tm (DOCUMENTO SEM VALIDADE — PARA TESTE) Tj ET
+BT /F2 16 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 735.0 Tm (CLÍNICA FICTÍCIA DE TESTES SINERGIA) Tj ET
+BT /F1 9 Tf 0.350 0.350 0.400 rg 1 0 0 1 60.0 717.0 Tm (Emissor fictício — documento gerado pelo SinergIA para testar o envio de atestados) Tj ET
+q 0.600 0.600 0.650 rg 60.0 705.0 475.0 1.0 re f Q
+BT /F2 20 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 660.0 Tm (ATESTADO MÉDICO) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 615.0 Tm (Atesto, para fins exclusivos de teste do sistema SinergIA, que a) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 597.0 Tm (paciente Brenda Alves Sousa, necessita de 3 \(três\) dias de afastamento de suas) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 579.0 Tm (atividades laborais, no período de 11/12/2026 a 13/12/2026.) Tj ET
+BT /F2 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 543.0 Tm (Período do afastamento:) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 225.0 543.0 Tm (11/12/2026 a 13/12/2026) Tj ET
+BT /F2 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 523.0 Tm (Duração:) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 225.0 523.0 Tm (3 \(três\) dias) Tj ET
+BT /F2 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 503.0 Tm (Motivo:) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 225.0 503.0 Tm (retorno para avaliação \(cenário de teste\)) Tj ET
+BT /F1 12 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 453.0 Tm (São Paulo - SP, 11 de dezembro de 2026.) Tj ET
+q 0.200 0.200 0.250 rg 60.0 397.0 280.0 0.8 re f Q
+BT /F1 10 Tf 0.000 0.000 0.000 rg 1 0 0 1 60.0 383.0 Tm (Assinatura fictícia — Profissional de Teste SinergIA \(sem registro profissional\)) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Title (Documento sem validade - para teste - atestado ficticio) /Producer (SinergIA - ferramenta de teste) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000002363 00000 n 
+0000002499 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+2628
+%%EOF
